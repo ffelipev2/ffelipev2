@@ -11,7 +11,7 @@
 
 <ul>
   <li>💪 Actualmente, trabajo en un <strong>laboratorio de Industria 4.0</strong> en la Universidad San Sebastián.</li>
-  <li>🔬 Soy docente en asignaturas como "Introducción a la Programación", "Diseño Web"  y "Programación Front End".</li>
+  <li>🔬 Soy docente en asignaturas como "Introducción a la Programación", "Taller de programación 1 y 2", "Diseño Web"  y "Programación Front End".</li>
   <li>✨ Me especializo en <strong>IoT</strong>, <strong>fabricación 3D</strong>, <strong> prototipado con Arduino</strong> y <strong> uso de drones</strong>.</li>
   <li>🏆 Ganador del tercer lugar en el <strong>Encuentro de Electromovilidad La Ruta Solar</strong>.</li>
 </ul>
