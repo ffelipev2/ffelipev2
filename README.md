@@ -1,79 +1,129 @@
-<h1 align="center">Hola, soy Felipe 👋</h1><p align="center">
-  <strong>Ingeniero Civil Informático · Docente de Educación Superior · Chile 🇨🇱</strong><br>
-  Magíster en Alta Dirección y Gestión de Instituciones Educacionales
-</p><p align="center">
-  <a href="https://felipeflores.tech/">🌐 Sitio web y portafolio</a> ·
-  <a href="https://www.linkedin.com/in/felipe-flores-2972b14a">LinkedIn</a> ·
-  <a href="mailto:ffelipev2@gmail.com">Contacto</a>
-</p><p align="center">
-  <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExajRxYWExa3B5c2dheTBiY3dicXhhejhpNzBmdTB1bGJpYnVjcjhjOCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/VbnUQpnihPSIgIXuZv/giphy.webp" alt="Gato con lentes frente a un computador" width="180" />
-</p><p align="center"><em>Entre el software, la electrónica y la curiosidad por saber qué más se puede hacer con las cosas.</em></p>👨‍💻 Sobre mí
-Soy ingeniero y docente de educación superior. Trabajo en un laboratorio de Industria 4.0 de la Universidad San Sebastián y me dedico a la enseñanza de la programación, el desarrollo de software y la aplicación de tecnologías en contextos educativos.
+<img align="right" width="175" alt="Gato con lentes frente a un computador" src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExajRxYWExa3B5c2dheTBiY3dicXhhejhpNzBmdTB1bGJpYnVjcjhjOCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/VbnUQpnihPSIgIXuZv/giphy.webp" />
 
-Me interesa especialmente conectar el mundo físico con el digital. Disfruto combinar software, electrónica, sistemas embebidos, inteligencia artificial y fabricación digital para desarrollar prototipos, automatizar procesos y explorar nuevas formas de utilizar la tecnología.
+<h1>Hola, soy Felipe 👋</h1>
 
-Mis proyectos personales suelen comenzar con una pregunta: ¿Y si hago que esto funcione de otra manera? Me gusta entender cómo funcionan los dispositivos, experimentar con ellos y desarrollar mis propias aplicaciones o herramientas, tanto para resolver problemas reales como por simple curiosidad.
-🔬 Áreas de interés
-- IoT y sistemas embebidos: ESP32, sensores, telemetría y dispositivos conectados.
-- Industria 4.0: gemelos digitales, robótica, automatización y monitoreo.
-- Desarrollo de software: aplicaciones web, móviles y herramientas de visualización de datos.
-- Inteligencia artificial aplicada: visión artificial e integración de modelos generativos con dispositivos físicos.
-- Fabricación digital: diseño, electrónica, prototipado, impresión 3D y drones.
-- Infraestructura tecnológica: redes, servidores, contenedores y servicios autogestionados.
-- Educación superior: enseñanza de la programación y aprendizaje basado en proyectos.
-🛠️ Tecnologías y herramientas
-Programación y desarrollo web
+<p><strong>Ingeniero Civil Informático y docente de educación superior en Chile.</strong><br/>
+Magíster en Alta Dirección y Gestión de Instituciones Educacionales.</p>
+
 <p>
-  <img src="https://skillicons.dev/icons?i=py,cpp,js,html,css,vue,flask,threejs,mysql&perline=9" alt="Python, C++, JavaScript, HTML, CSS, Vue.js, Flask, Three.js y MySQL" />
+<a href="https://felipeflores.tech/"><img alt="Mi portafolio" src="https://img.shields.io/badge/Mi%20portafolio-6654B8?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/felipe-flores-2972b14a"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-6654B8?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" /></a>
+<a href="mailto:ffelipev2@gmail.com"><img alt="Contacto" src="https://img.shields.io/badge/Contacto-6654B8?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" /></a>
 </p>
-Electrónica y desarrollo móvil
-<p>
-  <img src="https://skillicons.dev/icons?i=arduino,raspberrypi,androidstudio" alt="Arduino, Raspberry Pi y Android Studio" />
-</p>
-ESP32 · ESP8266 · Raspberry Pi Pico · BLE · Wi-Fi · LoRa · Sensores y actuadores
 
-Datos, infraestructura y herramientas de desarrollo
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,linux,git,github,vscode" alt="Docker, Linux, Git, GitHub y Visual Studio Code" />
-</p>
-Pandas · Streamlit · Jupyter · Selenium · Automatización de procesos
-🚀 Proyectos destacados
-Proyecto	Descripción	Enlaces
-Gemelo digital	Orientación de un dispositivo con ESP32-C3 y BNO08x reproducida en un modelo 3D en Android mediante BLE.	Código · Proyecto
-Monitor de calidad del aire	ESP32-S3, pantalla local y aplicación Android para consultar mediciones ambientales.	Proyecto
-Auto RC V2	Prototipo de vehículo a control remoto basado en ESP32-S3.	Código · Proyecto
-Cámara térmica Ziboo ZP2	Aplicación Android propia para recuperar el uso de una cámara térmica USB-C, con visor y exportación local.	Código · Proyecto
-HiGrow ESP32	Monitoreo de temperatura, humedad ambiental, sustrato y luminosidad mediante BLE.	Código · Proyecto
-Chat con LoRa	Mensajería entre placas Heltec mediante una interfaz web local, con detección de nodos y pantalla OLED.	Código · Proyecto
-UFACTORY LITE 6	Robótica aplicada a la educación y la industria.	Proyecto
-Más proyectos y documentación en felipeflores.tech/proyectos.
-🎓 Docencia y formación
-Como docente de educación superior, imparto asignaturas relacionadas con programación, desarrollo web y análisis de datos, entre ellas:
-- Introducción a la Programación.
-- Taller de Programación I y II.
-- Diseño de Sitios Web y Programación Front End.
-- Business Analytics y Reportes de Gestión.
-Me interesa acercar la tecnología a los estudiantes mediante actividades prácticas, experimentación y proyectos que conecten los contenidos con aplicaciones reales.
+<p><em>Entre el software, la electrónica y la curiosidad por saber qué más se puede hacer con las cosas.</em></p>
 
-📚 Formación, experiencia y publicaciones · Publicaciones académicas
-🏆 Reconocimientos y certificaciones
-- Tercer lugar en el Encuentro de Electromovilidad La Ruta Solar.
+
+
+
+## 👤 Sobre mí
+
+
+<p>Soy ingeniero y docente de educación superior. Trabajo en un laboratorio de Industria 4.0 de la Universidad San Sebastián y me dedico a la enseñanza de la programación, el desarrollo de software y la aplicación de tecnologías en contextos educativos.</p>
+
+<p>Me interesa conectar el mundo físico con el digital, combinando software, electrónica, sistemas embebidos, inteligencia artificial y fabricación digital para construir prototipos, automatizar procesos y explorar nuevas formas de utilizar la tecnología. Disfruto entender cómo funcionan los dispositivos y experimentar con ellos, tanto para resolver problemas reales como por simple curiosidad.</p>
+
+<blockquote><p>🐈 <strong>Tecnología con propósito.</strong> Proyectos, docencia y aprendizaje continuo, siempre con curiosidad (y gatos de por medio).</p></blockquote>
+
+
+## 🎯 Áreas de interés
+
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/intereses-dark.svg">
+  <img src="assets/intereses-light.svg" width="800" alt="Software: Aplicaciones web, móviles y herramientas.; IoT y embebidos: Microcontroladores, sensores y conectividad.; Automatización: Robótica, actuadores y control de procesos.; Datos y visualización: Dashboards, telemetría y gemelos digitales.; IA aplicada: Visión artificial e IA generativa.; Docencia: Educación tecnológica y programación.; Fabricación digital: Electrónica, prototipos e impresión 3D.; Infraestructura: Redes, servidores y servicios autogestionados.">
+</picture>
+
+
+## 🛠️ Tecnologías que utilizo
+
+
+<p>
+  <img height="28" alt="Python" src="https://img.shields.io/badge/Python-E9EAF2?style=for-the-badge&amp;logo=python&amp;logoColor=3776AB" />
+  <img height="28" alt="C/C++" src="https://img.shields.io/badge/C%2FC%2B%2B-E9EAF2?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=00599C" />
+  <img height="28" alt="JavaScript" src="https://img.shields.io/badge/JavaScript-E9EAF2?style=for-the-badge&amp;logo=javascript&amp;logoColor=A68A00" />
+  <img height="28" alt="HTML" src="https://img.shields.io/badge/HTML-E9EAF2?style=for-the-badge&amp;logo=html5&amp;logoColor=E34F26" />
+  <img height="28" alt="CSS" src="https://img.shields.io/badge/CSS-E9EAF2?style=for-the-badge&amp;logo=css&amp;logoColor=1572B6" />
+  <img height="28" alt="Vue.js" src="https://img.shields.io/badge/Vue.js-E9EAF2?style=for-the-badge&amp;logo=vuedotjs&amp;logoColor=258B64" />
+</p>
+
+<p>
+  <img height="28" alt="Arduino" src="https://img.shields.io/badge/Arduino-E9EAF2?style=for-the-badge&amp;logo=arduino&amp;logoColor=008184" />
+  <img height="28" alt="ESP32" src="https://img.shields.io/badge/ESP32-E9EAF2?style=for-the-badge&amp;logo=espressif&amp;logoColor=C52735" />
+  <img height="28" alt="Raspberry Pi" src="https://img.shields.io/badge/Raspberry%20Pi-E9EAF2?style=for-the-badge&amp;logo=raspberrypi&amp;logoColor=A22846" />
+  <img height="28" alt="Android" src="https://img.shields.io/badge/Android-E9EAF2?style=for-the-badge&amp;logo=android&amp;logoColor=258B64" />
+  <img height="28" alt="Docker" src="https://img.shields.io/badge/Docker-E9EAF2?style=for-the-badge&amp;logo=docker&amp;logoColor=1674B9" />
+  <img height="28" alt="Linux" src="https://img.shields.io/badge/Linux-E9EAF2?style=for-the-badge&amp;logo=linux&amp;logoColor=555555" />
+</p>
+
+<p>
+  <img height="28" alt="Flask" src="https://img.shields.io/badge/Flask-E9EAF2?style=for-the-badge&amp;logo=flask&amp;logoColor=555555" />
+  <img height="28" alt="Three.js" src="https://img.shields.io/badge/Three.js-E9EAF2?style=for-the-badge&amp;logo=threedotjs&amp;logoColor=555555" />
+  <img height="28" alt="MySQL" src="https://img.shields.io/badge/MySQL-E9EAF2?style=for-the-badge&amp;logo=mysql&amp;logoColor=4479A1" />
+  <img height="28" alt="Streamlit" src="https://img.shields.io/badge/Streamlit-E9EAF2?style=for-the-badge&amp;logo=streamlit&amp;logoColor=D94C55" />
+  <img height="28" alt="Git" src="https://img.shields.io/badge/Git-E9EAF2?style=for-the-badge&amp;logo=git&amp;logoColor=E44C30" />
+  <img height="28" alt="VS Code" src="https://img.shields.io/badge/VS%20Code-E9EAF2?style=for-the-badge" />
+</p>
+
+<p>También trabajo con ESP8266, Raspberry Pi Pico, BLE, LoRa, Pandas, Jupyter y Selenium.</p>
+
+<hr/>
+
+<table>
+<tr>
+<td width="60%" valign="top">
+<h3>🚀 Proyectos destacados</h3>
+<ul>
+<li><a href="https://github.com/ffelipev2/GemeloDigitalEsp32"><strong>Gemelo digital</strong></a> — ESP32, BNO08x, Android y visualización 3D.</li>
+<li><a href="https://felipeflores.tech/proyectos/calidad-aire-esp32-s3/"><strong>Calidad del aire</strong></a> — monitoreo ambiental con ESP32-S3.</li>
+<li><a href="https://github.com/ffelipev2/autoRC_ESP32"><strong>Auto RC V2</strong></a> — vehículo controlado con ESP32-S3.</li>
+<li><a href="https://github.com/ffelipev2/camaraZiboo"><strong>Cámara térmica Ziboo</strong></a> — aplicación Android propia.</li>
+<li><a href="https://github.com/ffelipev2/HiGrow-ESP32-BLE"><strong>HiGrow ESP32</strong></a> — monitoreo de sustrato y ambiente mediante BLE.</li>
+<li><a href="https://github.com/ffelipev2/Heltecv2_Chat"><strong>Chat con LoRa</strong></a> — mensajería con interfaz web local.</li>
+<li><a href="https://felipeflores.tech/proyectos/ufactory-lite-6/"><strong>UFACTORY LITE 6</strong></a> — robótica aplicada a la educación y la industria.</li>
+</ul>
+<a href="https://felipeflores.tech/proyectos/"><strong>Ver más proyectos en mi portafolio ↗</strong></a>
+</td>
+<td width="40%" valign="top">
+<h3>📚 En docencia</h3>
+<ul>
+<li>Introducción a la Programación.</li>
+<li>Taller de Programación I y II.</li>
+<li>Diseño de Sitios Web.</li>
+<li>Programación Front End.</li>
+<li>Business Analytics.</li>
+<li>Reportes de Gestión.</li>
+</ul>
+<p>Aprendizaje práctico, experimentación y proyectos tecnológicos.</p>
+<a href="https://felipeflores.tech/publicaciones/"><strong>Publicaciones académicas ↗</strong></a>
+</td>
+</tr>
+</table>
+
 <details>
-  <summary>Ver certificaciones y cursos</summary>- Generative AI Professional Certification (GAIPC™) — CertiProf.
+<summary>🏅 Formación, certificaciones y reconocimientos</summary>
+
+- Ingeniero Civil Informático.
+- Magíster en Alta Dirección y Gestión de Instituciones Educacionales.
+- Tercer lugar en el Encuentro de Electromovilidad La Ruta Solar.
+- Generative AI Professional Certification (GAIPC™) — CertiProf.
 - Generative IA Synchronous Course — ITCERT E.I.R.L.
 - Cyber Security Foundation Professional Certificate (CSFPC™) — CertiProf.
 - Lifelong Learning — CertiProf.
 - Scrum Foundation Professional Certification (SFPC™) — CertiProf.
 - Scrum Foundation Synchronous Course — ITCERT E.I.R.L.
-</details>Idiomas: Español (nativo) · Inglés (comprensión escrita intermedia).
-🐈 Fuera del código
-Me gustan los gatos, los videojuegos, la impresión 3D y los dispositivos electrónicos que probablemente terminaré intentando reprogramar. Siempre hay algún sensor, microcontrolador o prototipo dando vueltas por mi escritorio.
-🌐 Conectemos
-<p align="center">
-  <a href="https://felipeflores.tech/"><img src="https://img.shields.io/badge/Portafolio-felipeflores.tech-2563EB?style=flat-square&logo=googlechrome&logoColor=white" alt="Sitio web" /></a>
-  <a href="https://www.linkedin.com/in/felipe-flores-2972b14a"><img src="https://img.shields.io/badge/LinkedIn-Felipe%20Flores-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:ffelipev2@gmail.com"><img src="https://img.shields.io/badge/Correo-Contacto-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Correo electrónico" /></a>
-</p><p align="center">
-  <strong>Chao Mundo.</strong> 🐈‍⬛<br>
-  <sub>Diseñado con 💖 por Felipe Flores Valdebenito.</sub>
-</p>
+
+**Idiomas:** Español (nativo) · Inglés (comprensión escrita intermedia).
+
+[Más sobre mi trayectoria](https://felipeflores.tech/#experiencia)
+
+</details>
+
+<h2>🐾 Más sobre mí</h2>
+
+<p>Además de la tecnología y la docencia, me gustan los gatos, los videojuegos, la impresión 3D y los dispositivos electrónicos que probablemente terminaré intentando reprogramar. Siempre hay algo por aprender, construir o mejorar.</p>
+
+<hr/>
+
+<p align="right"><strong>☕ Chao Mundo. 🐈‍⬛</strong></p>
+<p align="center"><sub>Diseñado con 💖 por Felipe Flores Valdebenito.</sub></p>
