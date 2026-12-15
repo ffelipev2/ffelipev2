@@ -129,5 +129,6 @@ Magíster en Alta Dirección y Gestión de Instituciones Educacionales.</p>
 
 <hr/>
 
-<p align="right"><strong>☕ Chao Mundo. 🐈‍⬛</strong></p>
+<p align="center">☕ <strong>Chao Mundo.</strong> 🐈‍⬛
+</p>
 <p align="center"><sub>Diseñado con 💖 por Felipe Flores Valdebenito.</sub></p>
