@@ -1,5 +1,6 @@
-<img align="right" width="175" alt="Gato con lentes frente a un computador" src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExajRxYWExa3B5c2dheTBiY3dicXhhejhpNzBmdTB1bGJpYnVjcjhjOCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/VbnUQpnihPSIgIXuZv/giphy.webp" />
-
+<table>
+<tr>
+<td width="76%" valign="top">
 <h1>Hola, soy Felipe 👋</h1>
 
 <p><strong>Ingeniero Civil Informático y docente de educación superior en Chile.</strong><br/>
@@ -12,9 +13,12 @@ Magíster en Alta Dirección y Gestión de Instituciones Educacionales.</p>
 </p>
 
 <p><em>Entre el software, la electrónica y la curiosidad por saber qué más se puede hacer con las cosas.</em></p>
-
-
-
+</td>
+<td width="24%" align="center" valign="middle">
+<img width="175" alt="Gato con lentes frente a un computador" src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExajRxYWExa3B5c2dheTBiY3dicXhhejhpNzBmdTB1bGJpYnVjcjhjOCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/VbnUQpnihPSIgIXuZv/giphy.webp" />
+</td>
+</tr>
+</table>
 
 ## 👤 Sobre mí
 
